@@ -2,7 +2,7 @@
 
 Tablero de seguimiento a la programación del contratista de las ciclorrutas de la Sabana (ICCU, CTO 1246/2023): avance programado frente a la línea base, avance reportado por frente, subtramos en espera de predios, cronograma, hitos y actividades del periodo, con un mapa de subtramos sobre los ejes del proyecto.
 
-- **Programación:** `261105 ICCU 1246 de 2023 - PROGRAMACIÓN DE OBRA V0_LB.1.mpp` (MS Project), exportada e incrustada en la página. Trae la línea base y la programación vigente; no trae avance real.
+- **Programación:** `261006 ICCU 1246 de 2023 - PROGRAMACIÓN DE OBRA V0_LB.5.mpp` (MS Project, fecha de estado 21/11/2026), exportada e incrustada en la página. Trae la línea base, la programación vigente y el % completado. El avance real solo cuenta el % completado de actividades con inicio real anterior o igual a la fecha de estado; las que traen avance con fecha real futura se señalan en la página como inconsistencia del archivo.
 - **Avance reportado y estado predial:** hoja «FRENTES DE OBRA 2026», leída en vivo cada vez que se abre la página y cruzada por abscisa con cada subtramo. Si no responde, se usa un corte guardado y la página lo avisa. La hoja debe seguir compartida como «cualquier persona con el enlace puede ver».
 - **Ejes y predios:** los mismos de los tableros predial y ambiental (PROYECTO CICLORUTAS.kmz, IGAC).
 
